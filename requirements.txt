@@ -1,0 +1,12 @@
+# fastapi
+# uvicorn[standard]
+# sqlalchemy
+# psycopg2-binary
+# python-jose[cryptography]
+# passlib[bcrypt]
+# pydantic
+# numpy
+# python-multipart
+pandas
+requests
+scikit-learn
